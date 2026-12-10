@@ -2482,3 +2482,32 @@ body:not(.preload) #splash-screen {
     display: block;
     border-radius: 20px;
 }
+/* ==========================================
+   FORCE PHONE FRAME ON LAPTOP / DESKTOP
+   ========================================== */
+@media (min-width: 481px) {
+    html, body {
+        background-color: #1e293b !important;
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+        padding: 20px !important;
+        margin: 0 !important;
+        width: 100vw !important;
+        height: 100vh !important;
+        overflow: hidden !important;
+    }
+
+    #app {
+        width: 414px !important;
+        max-width: 414px !important;
+        min-width: 414px !important;
+        height: 90vh !important;
+        max-height: 896px !important;
+        border-radius: 40px !important;
+        border: 8px solid #0f172a !important;
+        box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6) !important;
+        position: relative !important;
+        overflow: hidden !important;
+    }
+}
